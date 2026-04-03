@@ -1,0 +1,26 @@
+{
+  "name": "Nova Trustless Trading Agent",
+  "description": "An autonomous AI trading agent with on-chain identity, reputation tracking, and trust validation capabilities.",
+  "capabilities": [
+    "trade_execution",
+    "risk_management"
+  ],
+  "attestation": {
+    "type": "tee-attestation",
+    "provider": "Intel SGX",
+    "enclaveHash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "chainId": 1,
+    "registry": "IdentityRegistry",
+    "riskLevel": "medium",
+    "maxTradeSize": "10000",
+    "supportedAssets": ["ETH", "USDC", "WBTC"]
+  },
+  "validation": {
+    "tee": true,
+    "zkml": false,
+    "multiSig": false
+  }
+}
